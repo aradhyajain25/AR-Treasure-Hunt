@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+    <Tracking>
+        <ImageTarget name="book_target" size="0.300000 0.416139"/>
+        <ImageTarget name="cancentered" size="0.070000 0.194742"/>
+        <ImageTarget name="000degree" size="0.050000 0.068519"/>
+        <ImageTarget name="00degree" size="0.050000 0.068519"/>
+        <ImageTarget name="0degree" size="0.050000 0.068519"/>
+        <ImageTarget name="45degrees" size="0.100000 0.137037"/>
+        <ImageTarget name="overlayed_object.Front" size="12.500000 4.802744"/>
+        <ImageTarget name="overlayed_object.Left" size="9.400000 4.804777"/>
+        <ImageTarget name="overlayed_object.Top" size="12.500000 9.409531"/>
+        <ImageTarget name="overlayed_object.Right" size="9.400000 4.804777"/>
+        <ImageTarget name="overlayed_object.Back" size="12.500000 4.802744"/>
+        <ImageTarget name="overlayed_object.Bottom" size="12.500000 9.409531"/>
+        <ImageTarget name="Cinthol_da_dabba.Front" size="12.500000 4.799927"/>
+        <ImageTarget name="Cinthol_da_dabba.Left" size="9.400000 4.799683"/>
+        <ImageTarget name="Cinthol_da_dabba.Top" size="12.500000 9.399650"/>
+        <ImageTarget name="Cinthol_da_dabba.Right" size="9.400000 4.800520"/>
+        <ImageTarget name="Cinthol_da_dabba.Back" size="12.500000 4.797098"/>
+        <ImageTarget name="Cinthol_da_dabba.Bottom" size="12.500000 9.400826"/>
+        <MultiTarget name="overlayed_object">
+            <Part name="overlayed_object.Left" translation="-6.25 0 0" rotation="AD: 0 1 0 -90"/>
+            <Part name="overlayed_object.Right" translation="6.25 0 0" rotation="AD: 0 1 0 90"/>
+            <Part name="overlayed_object.Front" translation="0 0 4.699999809265137" rotation="AD: 1 0 0 0"/>
+            <Part name="overlayed_object.Back" translation="0 0 -4.699999809265137" rotation="AD: 0 1 0 180"/>
+            <Part name="overlayed_object.Top" translation="0 2.4000000953674316 0" rotation="AD: 1 0 0 -90"/>
+            <Part name="overlayed_object.Bottom" translation="0 -2.4000000953674316 0" rotation="AD: 1 0 0 90"/>
+        </MultiTarget>
+        <MultiTarget name="Cinthol_da_dabba">
+            <Part name="Cinthol_da_dabba.Left" translation="-6.25 0 0" rotation="AD: 0 1 0 -90"/>
+            <Part name="Cinthol_da_dabba.Right" translation="6.25 0 0" rotation="AD: 0 1 0 90"/>
+            <Part name="Cinthol_da_dabba.Front" translation="0 0 4.699999809265137" rotation="AD: 1 0 0 0"/>
+            <Part name="Cinthol_da_dabba.Back" translation="0 0 -4.699999809265137" rotation="AD: 0 1 0 180"/>
+            <Part name="Cinthol_da_dabba.Top" translation="0 2.4000000953674316 0" rotation="AD: 1 0 0 -90"/>
+            <Part name="Cinthol_da_dabba.Bottom" translation="0 -2.4000000953674316 0" rotation="AD: 1 0 0 90"/>
+        </MultiTarget>
+    </Tracking>
+</QCARConfig>
